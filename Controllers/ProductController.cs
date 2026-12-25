@@ -19,7 +19,6 @@ namespace MVC_Sesssion_01.Controllers
         }
 
 
-
         [HttpGet]
         public IActionResult Search(int id)
         {
